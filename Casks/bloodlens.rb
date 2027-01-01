@@ -1,6 +1,6 @@
 cask "bloodlens" do
-  version "0.2.0"
-  sha256 "3d715e72b7ab04efd3394f658f71da678c63dafb2e62c22bdf40952a8bf954cc"
+  version "0.2.1"
+  sha256 "66b62e88d807f0b0f5f849d205f973684e656c47c2de4eda078f4dd4fa02264e"
 
   url "https://github.com/laksamanakeris/bloodlens/releases/download/v#{version}/Bloodlens-macos-arm64.zip"
   name "Bloodlens"
