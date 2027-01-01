@@ -22,7 +22,9 @@ cask "bloodlens" do
 
   caveats <<~EOS
     Bloodlens has no Apple Developer signature, so macOS blocks its first start.
-    Open it once. Then open System Settings > Privacy & Security, and click Open Anyway.
+    Open it once, and click Done. Then open System Settings > Privacy & Security,
+    and click Open Anyway. Each step:
+      https://github.com/laksamanakeris/bloodlens/blob/main/docs/first-start.md
 
     The Helm pages need helm: brew install helm
   EOS
